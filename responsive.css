@@ -33,6 +33,7 @@
 
 .award-explained > div {
   display: grid;
+  flex: 1;
   gap: .4rem;
 }
 
@@ -353,6 +354,12 @@ footer a:focus-visible { outline: none; box-shadow: var(--focus); border-radius:
   .project-card-compact { grid-template-columns: 1fr; }
   .project-card-compact > img { height: auto; border-right: 0; border-bottom: 1px solid var(--line); }
   .hero { min-height: auto; }
+  /* Coluna única: evita o vão de 5rem entre título e texto e a legenda estreita do reconhecimento */
+  .split,
+  .resume-section { gap: 2rem; }
+  .award-explained small { max-width: 64ch; }
+  /* .section{padding:5rem 0} do CSS base zerava o recuo lateral do contato */
+  .contact-section { width: 100%; padding-left: 20px; padding-right: 20px; }
 }
 
 @media (max-width: 620px) {
@@ -360,10 +367,11 @@ footer a:focus-visible { outline: none; box-shadow: var(--focus); border-radius:
   .hero-featured button { width: 100%; justify-content: space-between; }
   .about-pillars { grid-template-columns: 1fr; }
   .case-gallery-three figure:first-child { grid-column: auto; }
-  .language-switch button { min-width: 2rem; padding: .3rem .35rem; }
+  .language-switch button { min-width: 2.5rem; padding: .3rem .35rem; }
   .lightbox-shell { padding: 3.2rem .5rem .8rem; }
   .impact-list article { grid-template-columns: 2.4rem 1fr; }
   .case-summary { font-size: 1rem; }
+  .contact-section { padding-left: 14px; padding-right: 14px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

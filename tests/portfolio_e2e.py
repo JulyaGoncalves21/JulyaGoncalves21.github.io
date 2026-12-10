@@ -65,7 +65,7 @@ def assert_language(driver, language):
 
 def switch_language(driver, language):
     button = driver.find_element(By.CSS_SELECTOR, f"[data-lang='{language}']")
-    driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", button)
+    driver.execute_script("arguments[0].scrollIntoView({block: 'center', behavior: 'instant'});", button)
     if not button.is_displayed():
         raise AssertionError("language switch hidden")
     button.click()
@@ -104,7 +104,7 @@ def assert_dialogs(driver, language, width):
         assert_no_overflow(driver, f"{dialog_id} {width}")
 
         zoom = dialog.find_element(By.CSS_SELECTOR, "[data-zoom]")
-        driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", zoom)
+        driver.execute_script("arguments[0].scrollIntoView({block: 'center', behavior: 'instant'});", zoom)
         zoom.send_keys(Keys.ENTER)
         lightbox = driver.find_element(By.ID, "lightbox")
         wait(driver, lambda _: lightbox.get_property("open") is True, 5)
@@ -190,7 +190,7 @@ def run_viewport(width, height):
         assert "lang=es" in driver.current_url
 
         featured = driver.find_element(By.CSS_SELECTOR, ".hero-featured [data-dialog='tower-dialog']")
-        driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", featured)
+        driver.execute_script("arguments[0].scrollIntoView({block: 'center', behavior: 'instant'});", featured)
         featured.click()
         tower = driver.find_element(By.ID, "tower-dialog")
         wait(driver, lambda _: tower.get_property("open") is True, 5)
