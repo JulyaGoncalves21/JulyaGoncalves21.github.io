@@ -162,13 +162,14 @@ footer a:focus-visible { outline: none; box-shadow: var(--focus); border-radius:
 .project-card h3 { font-size: clamp(1.6rem, 2.6vw, 2.2rem); line-height: 1.15; }
 .project-body .card-link { margin-top: auto; align-self: flex-start; }
 .tag-list { margin: 1rem 0 1.5rem; }
+.tag-list li { font-size: .78rem; }
 .card-label { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; margin: 0; }
 .badge-new {
   padding: .22rem .6rem;
   border-radius: 999px;
   background: var(--magenta);
   color: var(--white);
-  font-size: .64rem;
+  font-size: .75rem;
   letter-spacing: .12em;
 }
 .card-link { border-radius: 999px; padding: .65rem 1.15rem; color: var(--teal); }
@@ -256,7 +257,7 @@ footer a:focus-visible { outline: none; box-shadow: var(--focus); border-radius:
   font-weight: 650;
 }
 .case-status.is-partial { border-left-color: var(--gold); }
-.case-status-label { color: var(--magenta); font-size: .7rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.case-status-label { color: var(--magenta); font-size: .75rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
 .case-facts { overflow: hidden; margin: 1.8rem 0 2.6rem; border-radius: 14px; }
 .case-facts h3 { margin: 0 0 .4rem; }
 .case-facts p { margin: 0; }
@@ -341,6 +342,11 @@ footer a:focus-visible { outline: none; box-shadow: var(--focus); border-radius:
   }
   .site-header nav.is-open { display: flex; }
   .site-header nav a::after { display: none; }
+  /* Áreas de toque confortáveis em tablet e celular */
+  .menu-toggle { min-width: 44px; min-height: 44px; }
+  .language-switch button { min-width: 40px; min-height: 40px; }
+  .text-link { display: inline-flex; align-items: center; min-height: 40px; }
+  footer a[href="#top"] { display: inline-flex; align-items: center; min-height: 40px; }
 }
 
 @media (max-width: 900px) {
