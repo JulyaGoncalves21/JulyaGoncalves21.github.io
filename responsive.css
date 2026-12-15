@@ -240,7 +240,8 @@ footer a:focus-visible { outline: none; box-shadow: var(--focus); border-radius:
 .contact-section .contact-topics { color: var(--white); font-weight: 700; }
 
 /* Estudos de caso */
-.case-dialog { border-radius: 22px; }
+.case-dialog { border-radius: 22px; overflow-wrap: anywhere; }
+.case-facts article, .case-gallery figure { min-width: 0; }
 .case-dialog h2 { margin-bottom: 1rem; }
 .case-summary { max-width: 780px; margin: 0 0 1.2rem; color: var(--muted); font-size: 1.1rem; }
 .case-facts { overflow: hidden; margin: 1.8rem 0 2.6rem; border-radius: 14px; }
