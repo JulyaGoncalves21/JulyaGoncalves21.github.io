@@ -347,6 +347,7 @@ footer a:focus-visible { outline: none; box-shadow: var(--focus); border-radius:
 }
 
 @media (max-width: 620px) {
+  .project-card-wide > img { height: auto; border-right: 0; border-bottom: 1px solid var(--line); }
   .hero-featured ul { flex-direction: column; }
   .hero-featured button { width: 100%; justify-content: space-between; }
   .about-pillars { grid-template-columns: 1fr; }
