@@ -21,16 +21,16 @@ Trilingual (PT · EN · ES) static portfolio connecting Organizational Communica
 
 ## Case studies
 
-Each case study opens in an accessible dialog with: problem, contribution, solution, technologies and methods, business value, a zoomable gallery, learnings and the project status. All visuals are new, synthetic and contain **no corporate data**.
+Each case study opens in an accessible dialog with: problem, contribution, solution, technologies and methods, business value, a zoomable gallery, and learnings. All visuals are new, synthetic and contain **no corporate data**.
 
-| # | Case study | Focus | Status shown on the site | Public repository |
-|:-:|---|---|---|---|
-| 1 | **Pricing Intelligence** *(new)* | Market listings, network sales, model standardization and reference prices in one Power BI decision view (Python, Power Query, DAX, Deneb) | In operational use · full update validated end to end (Dec 2026) | — |
-| 2 | **Automation Control Tower** *(new)* | One entry point to run, monitor, pause and diagnose every automation; shared safeguards, logs and test modes | In use · self-test passing for every launcher (Dec 2026) | — |
-| 3 | **Vehicle Operations Traceability Platform** | Vehicle consultation, traceability, transfer timeline and document status (Power Apps + automation) | Preserved · in operational use, scheduled weekday runs (2026) | [chassis-operations-platform](https://github.com/JulyaGoncalves21/chassis-operations-platform) |
-| 4 | **Kaizen Portfolio Analytics** | Portfolio overview, contribution map, diagnosis and improvement pipeline | Preserved · in use, latest full update validated (Dec 2026) | [kaizen-analytics-pipeline](https://github.com/JulyaGoncalves21/kaizen-analytics-pipeline) |
-| 5 | **Data Analysis & Dashboards** | Performance evolution, lead flow, segmentation, campaign engagement and decision support | Preserved · capability showcase built with synthetic data | — |
-| 6 | **Vehicle Listing Publication Automation** *(complementary)* | Reconciliation between systems, approval rules, a four-operation publishing flow and photo upload checks | Implemented and partially validated · read-only update executed; publishing operations under controlled validation | — |
+| # | Case study | Focus | Public repository |
+|:-:|---|---|---|
+| 1 | **Pricing Intelligence** *(new)* | Market listings, network sales, model standardization and reference prices in one Power BI decision view (Python, Power Query, DAX, Deneb) | — |
+| 2 | **Automation Control Tower** *(new)* | One entry point to run, monitor, pause and diagnose every automation; shared safeguards, logs and test modes | — |
+| 3 | **Vehicle Operations Traceability Platform** | Vehicle consultation, traceability, transfer timeline and document status (Power Apps + automation) | [chassis-operations-platform](https://github.com/JulyaGoncalves21/chassis-operations-platform) |
+| 4 | **Kaizen Portfolio Analytics** | Portfolio overview, contribution map, diagnosis and improvement pipeline | [kaizen-analytics-pipeline](https://github.com/JulyaGoncalves21/kaizen-analytics-pipeline) |
+| 5 | **Data Analysis & Dashboards** | Performance evolution, lead flow, segmentation, campaign engagement and decision support | — |
+| 6 | **Vehicle Listing Publication Automation** *(complementary)* | Reconciliation between systems, approval rules, a four-operation publishing flow and photo upload checks | — |
 
 Projects 1, 2 and 6 are presented as **conceptual demonstrations**: the source code belongs to a private corporate context and is not published.
 

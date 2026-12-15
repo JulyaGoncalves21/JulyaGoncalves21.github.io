@@ -243,22 +243,6 @@ footer a:focus-visible { outline: none; box-shadow: var(--focus); border-radius:
 .case-dialog { border-radius: 22px; }
 .case-dialog h2 { margin-bottom: 1rem; }
 .case-summary { max-width: 780px; margin: 0 0 1.2rem; color: var(--muted); font-size: 1.1rem; }
-.case-status {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: .4rem .9rem;
-  max-width: 880px;
-  margin: 0;
-  padding: .75rem 1rem;
-  border-left: 4px solid var(--teal-2);
-  border-radius: 10px;
-  background: var(--mist);
-  font-size: .92rem;
-  font-weight: 650;
-}
-.case-status.is-partial { border-left-color: var(--gold); }
-.case-status-label { color: var(--magenta); font-size: .75rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
 .case-facts { overflow: hidden; margin: 1.8rem 0 2.6rem; border-radius: 14px; }
 .case-facts h3 { margin: 0 0 .4rem; }
 .case-facts p { margin: 0; }

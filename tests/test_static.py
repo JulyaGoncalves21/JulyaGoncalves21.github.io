@@ -104,7 +104,7 @@ class StaticChecks(unittest.TestCase):
 
     def test_case_studies_have_required_sections(self):
         for case in ("pricing", "tower", "publication", "vehicle", "kaizen", "analytics"):
-            for field in ("status", "challenge", "contribution", "solution", "value", "methods", "learnings"):
+            for field in ("challenge", "contribution", "solution", "value", "methods", "learnings"):
                 self.assertIn(f"{case}.{field}", self.copy["en"], f"{case}.{field}")
                 self.assertIn(f'data-i18n="{case}.{field}"', self.html, f"{case}.{field} not rendered")
 
